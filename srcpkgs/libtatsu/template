@@ -1,0 +1,30 @@
+# Template file for 'libtatsu'
+pkgname=libtatsu
+version=1.0.5
+revision=1
+build_style=gnu-configure
+configure_args="--disable-static"
+hostmakedepends="automake libtool pkgconf libcurl"
+makedepends="python3-devel libglib-devel libxml2-devel libplist-devel libcurl-devel"
+short_desc="Library handling the communication with Apple's Tatsu Signing Server (TSS)"
+maintainer="Orphaned <orphan@voidlinux.org>"
+license="LGPL-2.1-only"
+homepage="https://libimobiledevice.org"
+changelog="https://raw.githubusercontent.com/libimobiledevice/libtatsu/master/NEWS"
+distfiles="https://github.com/libimobiledevice/libtatsu/archive/${version}.tar.gz"
+checksum=d98e973747b3a03c1befb1875fa43b1a109b1b332ae2252d8d471b4cfb91df6d
+
+pre_configure() {
+	echo "$version" > .tarball-version
+	autoreconf -fi
+}
+
+libtatsu-devel_package() {
+	depends="libtatsu>=${version}_${revision} libplist-devel>=2.6.0"
+	short_desc+=" - development files"
+	pkg_install() {
+		vmove usr/include
+		vmove usr/lib/pkgconfig
+		vmove usr/lib/*.so
+	}
+}
