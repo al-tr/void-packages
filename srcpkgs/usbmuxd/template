@@ -1,6 +1,6 @@
 # Template file for 'usbmuxd'
 pkgname=usbmuxd
-version=1.1.1
+version=1.1.2
 revision=1
 build_style=gnu-configure
 configure_args="--without-systemd"
@@ -12,12 +12,13 @@ maintainer="Orphaned <orphan@voidlinux.org>"
 license="GPL-2.0-or-later, LGPL-2.1-or-later"
 homepage="http://github.com/libimobiledevice/usbmuxd/"
 changelog="https://raw.githubusercontent.com/libimobiledevice/usbmuxd/master/NEWS"
-distfiles="http://github.com/libimobiledevice/usbmuxd/archive/${version}.tar.gz"
-checksum=e7ce30143e69d77fc5aa6fb0cb5f0cfcdbeff47eb1ac7fd90ac259a90de9fadd
+distfiles="http://github.com/al-tr/usbmuxd/archive/${version}.tar.gz"
+checksum=9020cae5b37b9de13144e31d6cc421c9bfd5ed4f9f84c5a3186b9f7f16b582f4
 usbmux_homedir="/var/lib/lockdown"
 system_accounts="usbmux"
 
 pre_configure() {
+	echo "$version" > .tarball-version
 	autoreconf -fi
 }
 
