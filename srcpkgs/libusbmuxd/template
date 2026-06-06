@@ -1,6 +1,6 @@
 # Template file for 'libusbmuxd'
 pkgname=libusbmuxd
-version=2.1.1
+version=2.1.2
 revision=1
 build_style=gnu-configure
 hostmakedepends="automake libtool pkg-config"
@@ -10,8 +10,8 @@ maintainer="Orphaned <orphan@voidlinux.org>"
 license="LGPL-2.1-only"
 homepage="https://libimobiledevice.org"
 changelog="https://raw.githubusercontent.com/libimobiledevice/libusbmuxd/master/NEWS"
-distfiles="https://github.com/libimobiledevice/libusbmuxd/archive/${version}.tar.gz"
-checksum=bcc185615a0f4ba80b617696235a084c64b68a1bf546a1dedd85da6b62b8cfbe
+distfiles="https://github.com/al-tr/libusbmuxd/archive/${version}.tar.gz"
+checksum=33177ca01a156cb8e97f200543c416b96312a62e757785fe8d166db32ee18906
 
 pre_configure() {
 	echo "$version" > .tarball-version

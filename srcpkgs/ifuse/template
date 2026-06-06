@@ -1,6 +1,6 @@
 # Template file for 'ifuse'
 pkgname=ifuse
-version=1.2.0
+version=1.2.2
 revision=1
 build_style=gnu-configure
 hostmakedepends="pkg-config automake"
@@ -11,8 +11,8 @@ maintainer="Orphaned <orphan@voidlinux.org>"
 license="LGPL-2.1-or-later"
 homepage="http://libimobiledevice.org/"
 changelog="https://raw.githubusercontent.com/libimobiledevice/ifuse/master/NEWS"
-distfiles="http://github.com/libimobiledevice/ifuse/archive/${version}.tar.gz"
-checksum=29ab853037d781ef19f734936454c7f7806d1c46fbcca6e15ac179685ab37c9c
+distfiles="http://github.com/al-tr/ifuse/archive/${version}.tar.gz"
+checksum=1cafb425cd685dda25bc14fb03a198680f0b7b8760a3b095b5feed81395e231d
 
 pre_configure() {
 	echo "$version" > .tarball-version

@@ -1,6 +1,6 @@
 # Template file for 'libtatsu'
 pkgname=libtatsu
-version=1.0.5
+version=1.0.6
 revision=1
 build_style=gnu-configure
 configure_args="--disable-static"
@@ -11,8 +11,8 @@ maintainer="Orphaned <orphan@voidlinux.org>"
 license="LGPL-2.1-only"
 homepage="https://libimobiledevice.org"
 changelog="https://raw.githubusercontent.com/libimobiledevice/libtatsu/master/NEWS"
-distfiles="https://github.com/libimobiledevice/libtatsu/archive/${version}.tar.gz"
-checksum=d98e973747b3a03c1befb1875fa43b1a109b1b332ae2252d8d471b4cfb91df6d
+distfiles="https://github.com/al-tr/libtatsu/archive/${version}.tar.gz"
+checksum=8d83e4831e1303696c87d1f6e6efc93276c7061d52e51fc47480930cd067c5d4
 
 pre_configure() {
 	echo "$version" > .tarball-version

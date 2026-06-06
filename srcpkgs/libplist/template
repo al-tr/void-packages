@@ -1,6 +1,6 @@
 # Template file for 'libplist'
 pkgname=libplist
-version=2.7.0
+version=2.7.1
 revision=1
 build_style=gnu-configure
 configure_args="--disable-static"
@@ -11,8 +11,8 @@ maintainer="Orphaned <orphan@voidlinux.org>"
 license="LGPL-2.1, GPL-2.0"
 homepage="https://libimobiledevice.org"
 changelog="https://raw.githubusercontent.com/libimobiledevice/libplist/master/NEWS"
-distfiles="https://github.com/libimobiledevice/libplist/archive/${version}.tar.gz"
-checksum=66fa17a29270cb25ceaf189430ea38037c066652c2989b58d7ef6120b1a208d3
+distfiles="https://github.com/al-tr/libplist/archive/${version}.tar.gz"
+checksum=250e3fe7f7e6a2d64916c405bf14ce9ad482daec49209cfb0e129633d3c07cb1
 
 pre_configure() {
 	echo "$version" > .tarball-version

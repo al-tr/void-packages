@@ -1,6 +1,6 @@
 # Template file for 'libimobiledevice'
 pkgname=libimobiledevice
-version=1.4.0
+version=1.4.1
 revision=1
 build_style=gnu-configure
 hostmakedepends="automake libtool pkgconf python3-Cython"
@@ -11,8 +11,8 @@ maintainer="Orphaned <orphan@voidlinux.org>"
 license="LGPL-2.1-only"
 homepage="https://libimobiledevice.org"
 changelog="https://raw.githubusercontent.com/libimobiledevice/libimobiledevice/master/NEWS"
-distfiles="https://github.com/libimobiledevice/libimobiledevice/archive/${version}.tar.gz"
-checksum=99e042acc1513815c36816723de52e0d0892e081f36ec29672531ce99ed59ccd
+distfiles="https://github.com/al-tr/libimobiledevice/archive/${version}.tar.gz"
+checksum=b56f67f1f640e91fb38ce07089637e8e194d244ea6a52760e0bc3ac651dd4161
 
 if [ "$CROSS_BUILD" ]; then
 	configure_args="ac_cv_sys_file_offset_bits=yes ac_cv_sys_large_file=yes"
